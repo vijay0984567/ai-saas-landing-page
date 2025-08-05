@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 AI SaaS Landing Page
 
-## Getting Started
+A stunning, modern, and responsive SaaS landing page built with Next.js, React, and Tailwind CSS. Designed to showcase an AI-powered product suite with beautifully animated sections, interactive pricing calculator, testimonial carousel, and modern design aesthetics.
 
-First, run the development server:
+---
+
+## 📌 Live Demo
+
+> 🌍 **Base URL**: [`https://ai-saas-landing-page-gamma.vercel.app`](https://ai-saas-landing-page-gamma.vercel.app)
+
+---
+
+## 📂 Folder Structure
+
+```
+src/
+├── app/                             # Next.js 13+ App directory
+│   ├── layout.tsx                   # App layout wrapper
+│   ├── page.tsx                     # Main landing page
+│   └── globals.css                  # Tailwind & global styles
+│
+└── components/                      # Reusable UI components
+    ├── ui/                          # Buttons, cards, etc. (optional)
+    └── sections/                    # Full page sections
+        ├── HeroSection.tsx
+        ├── FeaturesSection.tsx
+        ├── PricingSection.tsx
+        ├── TestimonialsSection.tsx
+        ├── SignupSection.tsx
+        ├── PricingCalculatorSection.tsx
+        ├── DemoSection.tsx
+        ├── BlogSection.tsx
+        ├── FAQSection.tsx
+        └── Footer.tsx
+```
+
+---
+
+## ⚙️ Tech Stack
+
+- **Next.js 13 (App Router)**
+- **React 18** 
+- **Tailwind CSS** 
+- **Framer Motion** for animations
+- **Lucide Icons**
+- **Swiper.js** for carousel
+- Deployed via **Vercel**
+
+---
+
+## ✨ Features
+
+### 🔥 Eye-catching Hero Section with gradient overlay
+### ⚙️ Modular Features grid with interactive hover effects
+### 💰 Pricing Plans + Bonus: Interactive Pricing Calculator
+### 🧪 Testimonials Carousel (Swiper)
+### 📝 Blog Preview Section
+### 🎥 Signup & Demo Sections with CTAs
+### ❓ FAQs (Collapsible)
+### 🔻 Enhanced Footer with links, contact & social icons
+### 🌗 Fully Responsive + Dark-themed
+
+
+---
+
+## 📦 Setup Instructions (Local)
+
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/vijay0984567/ai-saas-landing-page.git
+cd ai-saas-landing-page
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔮 Future Improvements
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Add CMS integration for dynamic blog (e.g., Sanity, Contentful)
+- Add form handling using Formik or React Hook Form
+- Animate scroll interactions (AOS or Framer)
+- Add multilingual support (i18n)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 👤 Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Vijay Kumar**  
+[`@vijay0984567`](https://github.com/vijay0984567)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
